@@ -1,0 +1,4 @@
+Красный - первый цвет радуги.
+git init -b main
+git status
+git add -А

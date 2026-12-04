@@ -1,4 +1,11 @@
 Красный - первый цвет радуги.
+git --version
+git config --global user.name "Stanislav Kononenko"
+git config --global user.email "s.kononenko@okonti.ru"
 git init -b main
 git status
 git add -А
+git rm --cached <file>
+git restore <file>
+git commit -m "<сообщение>"
+git log

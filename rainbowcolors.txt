@@ -13,3 +13,5 @@ git branch
 git branch feature
 git switch <имя_ветки>
 git checkout <имя_ветки>
+git push <короткое_имя> -d <имя ветки>
+git branch -d <имя_ветки>

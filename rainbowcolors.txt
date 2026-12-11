@@ -22,3 +22,4 @@ git fetch -p
 git branch -d <имя_ветки>
 git branch -u <короткое_имя>/<имя_ветки>
 git push
+Выйти из VIM (Shift + Z, Shift + Z)

@@ -15,3 +15,10 @@ git switch <имя_ветки>
 git checkout <имя_ветки>
 git push <короткое_имя> -d <имя ветки>
 git branch -d <имя_ветки>
+git branch --all
+git branch -vv
+git fetch <короткое_имя>
+git fetch -p
+git branch -d <имя_ветки>
+git branch -u <короткое_имя>/<имя_ветки>
+git push

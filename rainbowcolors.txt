@@ -27,3 +27,10 @@ git rebase
 git pull
 git cat-file -р <хеш_ коммита>
 Выйти из VIM (Shift + Z, Shift + Z)
+git stash
+git stash pop
+git stash list
+git stash drop
+git reset --hard HEAD
+git merge --abort
+git rebase <имя_ветки>
